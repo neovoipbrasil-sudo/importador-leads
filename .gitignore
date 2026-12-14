@@ -1,0 +1,4 @@
+# Nunca versionar credenciais nem planilhas com dados pessoais
+bitrix-webhook.txt
+*.csv
+*.zip
